@@ -9,4 +9,3 @@
 ## Cached Reconstruction vs PHAM
 
 ## Search vs PHAM
-[pham_search.zip](https://github.com/jamadaha/P10/files/15454531/pham_search.zip)
