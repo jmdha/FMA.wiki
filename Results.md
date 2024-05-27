@@ -3,6 +3,8 @@
 
 ## Search vs FD
 
+## Plan length vs Time
+
 # Pham
 ## Cached Reconstruction vs PHAM vs FD
 
